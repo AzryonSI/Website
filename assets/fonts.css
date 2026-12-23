@@ -1,0 +1,17 @@
+@font-face {
+  font-family: "D-DIN";
+  src: url("./fonts/D-DIN.woff2") format("woff2"),
+       url("https://cdn.jsdelivr.net/gh/amcchord/datto-d-din@main/D-DIN.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "D-DIN";
+  src: url("./fonts/D-DIN-Bold.woff2") format("woff2"),
+       url("https://cdn.jsdelivr.net/gh/amcchord/datto-d-din@main/D-DIN-Bold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
